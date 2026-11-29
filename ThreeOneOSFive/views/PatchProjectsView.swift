@@ -4,7 +4,8 @@ import UniformTypeIdentifiers
 
 private enum PatchPackagePickerPolicy {
     static let packageType = UTType(filenameExtension: "3105") ?? .data
-    static let allowedContentTypes: [UTType] = [packageType, .data]
+    static let ownPackageType = UTType(filenameExtension: "777") ?? .data
+    static let allowedContentTypes: [UTType] = [packageType, ownPackageType, .data]
     static let copiesSelectedDocument = true
 }
 
